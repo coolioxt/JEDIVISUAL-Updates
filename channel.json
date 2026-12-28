@@ -1,23 +1,19 @@
 {
   "schema": 1,
   "plugin": "com.jedivisual.photoshop",
-  "version": "2.0.22",
+  "version": "2.0.23",
   "minPS": "23.3.0",
-  "size": 1777433,
-  "sha256": "3399706303f3234e6a7a0dc80bbcc6734c45179b777b6ee3d091f5d66069dc65",
+  "size": 1777218,
+  "sha256": "1bc2f21aecdb626eee35f52ee4dfb341252308737f5a973035b4b7a743f9e927",
   "notes": {
     "zh": [
-      "修复「修改 → 本地 AI」中 ControlNet 等模型的选区写回问题。可预览取景和蒙版，默认只读选区外接框。新图层按原选区校验，失败时撤销本次写入。",
-      "本地修改可跟随选区或手动选择比例，并显示实际生成尺寸。顶部进度条显示阶段、用时和可用的生成步数。",
-      "本地优化提示词、看图写词和识图填词改用 Qwen4-35B-A3B。请先在「设置 → 本地模型」更新引擎到 2.0.3，再到「提示词」下载或关联 4-bit 模型。",
-      "设置默认打开「通用」。本地模型按用途分组，引擎安装和更新放在顶部，模型库关联和下载位置分开管理。"
+      "所有本地 AI 任务结束后立即释放模型内存。深度、法线和布光室的几何分析不再保留模型 5 分钟。",
+      "移除「生成完成后自动释放内存」开关。升级后自动忽略旧版的保留设置，已安装的模型和目录设置继续沿用。"
     ],
     "en": [
-      "Fixed selection placement for ControlNet and other local edits. Preview the crop and mask. The panel checks the original selection mask and rolls back a failed write.",
-      "Follow the selection or choose an aspect ratio and see the output size. The progress bar shows stages, elapsed time and available generation steps.",
-      "Local rewriting and image descriptions now use Qwen4-35B-A3B. In Settings → Local models, update the engine to 2.0.3, then install or link the 4-bit model under Prompts.",
-      "Settings opens on General. Local models are grouped by task, with engine updates at the top and separate controls for linked folders and downloads."
+      "All local AI tasks now release model memory as soon as they finish. Depth, normal map and Lightsmith analysis no longer keep models loaded for five minutes.",
+      "Removed the release toggle. The panel ignores the old retention preference and keeps your installed models and folder settings."
     ]
   },
-  "signature": "38cd0721d15b848d3f26d33a12cc717224d6b2ca9962fee8b966456e72a0df53d47120870599ae7269e401334d7aac8a3f46d29e0fb15b8203ca39041997cf0e"
+  "signature": "199e706bca367e42a3a8ffa4f918a0538d6467be1819e54827a139391a0074ca6e1735cf8178fa16bb7019ca177fff55499e5cfd1d8101a41ec7f9889e87980f"
 }

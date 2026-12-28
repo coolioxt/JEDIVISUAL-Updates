@@ -1,6 +1,12 @@
 # JEDIVISUAL for Photoshop
 
-**插件版本 2.0.22**　·　[下载 CCX](https://github.com/coolioxt/JEDIVISUAL-Updates/releases/download/v2.0.22/JEDIVISUAL-2.0.22.ccx)　·　[更新记录](https://github.com/coolioxt/JEDIVISUAL-Updates/releases)　·　[备用下载](./dist/JEDIVISUAL-2.0.22.ccx)
+**插件版本 2.0.23**　·　[下载 CCX](https://github.com/coolioxt/JEDIVISUAL-Updates/releases/download/v2.0.23/JEDIVISUAL-2.0.23.ccx)　·　[更新记录](https://github.com/coolioxt/JEDIVISUAL-Updates/releases)　·　[备用下载](./dist/JEDIVISUAL-2.0.23.ccx)
+
+## 2.0.23 更新内容
+
+所有本地 AI 任务结束后立即释放本次加载的模型内存。深度图、法线图和布光室的几何分析也不再保留模型 5 分钟。已移除「生成完成后自动释放内存」开关，旧版的保留设置自动失效。
+
+从 2.0.22 升级时只需更新插件，已配置的模型目录、引擎 2.0.3 和 MCP 连接器可以继续使用。模型文件保留在原位置，下次运行时会重新加载，无需重新下载。
 
 ## 安装与激活
 
