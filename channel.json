@@ -1,21 +1,23 @@
 {
   "schema": 1,
   "plugin": "com.jedivisual.photoshop",
-  "version": "2.0.21",
+  "version": "2.0.22",
   "minPS": "23.3.0",
-  "size": 1772051,
-  "sha256": "cfe7b10fba43b433fe0fc39ac599d08026aa51db1cf486f8451250893e35b644",
+  "size": 1777433,
+  "sha256": "3399706303f3234e6a7a0dc80bbcc6734c45179b777b6ee3d091f5d66069dc65",
   "notes": {
     "zh": [
-      "新增「修改 → 本地 AI」。选区修改可直接用 FLUX.3、Z-Image、ControlNet 和 MiniMax-H3-Image，结果写入蒙版图层。",
-      "Z-Image 可调三档改动幅度。ControlNet 支持预览控制图，建筑直线与物体轮廓可调线条密度。",
-      "「优化提示词」和「识图填词」可选本地 Qwen3.8-27B。Z-Image 与 ControlNet 可看图写词。请将本地引擎更新到 2.0.2，按需下载或关联 Qwen。"
+      "修复「修改 → 本地 AI」中 ControlNet 等模型的选区写回问题。可预览取景和蒙版，默认只读选区外接框。新图层按原选区校验，失败时撤销本次写入。",
+      "本地修改可跟随选区或手动选择比例，并显示实际生成尺寸。顶部进度条显示阶段、用时和可用的生成步数。",
+      "本地优化提示词、看图写词和识图填词改用 Qwen4-35B-A3B。请先在「设置 → 本地模型」更新引擎到 2.0.3，再到「提示词」下载或关联 4-bit 模型。",
+      "设置默认打开「通用」。本地模型按用途分组，引擎安装和更新放在顶部，模型库关联和下载位置分开管理。"
     ],
     "en": [
-      "Modify → Local AI edit adds masked selection edits with FLUX.3, Z-Image, ControlNet and MiniMax-H3-Image.",
-      "Z-Image has three levels of change. Preview ControlNet guides and adjust line detail for architecture and object outlines.",
-      "Use local Qwen3.8-27B for prompt rewriting, Creative Upscale and scene descriptions for Z-Image. Update the engine to 2.0.2 and install or link Qwen as needed."
+      "Fixed selection placement for ControlNet and other local edits. Preview the crop and mask. The panel checks the original selection mask and rolls back a failed write.",
+      "Follow the selection or choose an aspect ratio and see the output size. The progress bar shows stages, elapsed time and available generation steps.",
+      "Local rewriting and image descriptions now use Qwen4-35B-A3B. In Settings → Local models, update the engine to 2.0.3, then install or link the 4-bit model under Prompts.",
+      "Settings opens on General. Local models are grouped by task, with engine updates at the top and separate controls for linked folders and downloads."
     ]
   },
-  "signature": "112e82bec334a5c5970b4ea2113b45ecc4dcd8927c5a0a4eebb204b2223d10a871c808f591132bff04749854124881d0c2455c13a361362720a7243a8718a302"
+  "signature": "38cd0721d15b848d3f26d33a12cc717224d6b2ca9962fee8b966456e72a0df53d47120870599ae7269e401334d7aac8a3f46d29e0fb15b8203ca39041997cf0e"
 }
