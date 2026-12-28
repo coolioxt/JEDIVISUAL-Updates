@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "plugin": "com.jedivisual.photoshop",
+  "version": "2.0.19",
+  "minPS": "23.3.0",
+  "size": 1709497,
+  "sha256": "60e026f600c18e8fcb698765608ec32a0b29c15c8b3810ddf93422b7e6fb4547",
+  "notes": {
+    "zh": [
+      "在面板内检查更新、查看更新内容并启动升级。",
+      "自动核对签名和安装包，下载失败可重试。",
+      "同机升级沿用有效授权，补回缺失的个人设置。"
+    ],
+    "en": [
+      "Check for updates, read release notes and start an upgrade in the panel.",
+      "Verify the release signature and installer before opening Creative Cloud.",
+      "Keep your valid activation and recover missing preferences on this computer."
+    ]
+  },
+  "signature": "0f264e43ed1ccef1e8aa7929f899d2cc671758f9c9744cb0e8cd08d5b95c833b1e85feaadbf4f8d2376e52d565d9b499515d926ca40a850d0d821d98d9d43003"
+}
