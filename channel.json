@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "plugin": "com.jedivisual.photoshop",
-  "version": "2.0.23",
+  "version": "2.0.24",
   "minPS": "23.3.0",
-  "size": 1777218,
-  "sha256": "1bc2f21aecdb626eee35f52ee4dfb341252308737f5a973035b4b7a743f9e927",
+  "size": 1779572,
+  "sha256": "f4578bcc4c89ce0616bb66eea70d55e148dccd8e80be1d845f45862b43a11c7d",
   "notes": {
     "zh": [
-      "所有本地 AI 任务结束后立即释放模型内存。深度、法线和布光室的几何分析不再保留模型 5 分钟。",
-      "移除「生成完成后自动释放内存」开关。升级后自动忽略旧版的保留设置，已安装的模型和目录设置继续沿用。"
+      "「创作」和「修改」中的本地生图改用百分比进度条，同时显示当前阶段和实际采样步数。进度随任务回报推进，成功写入 Photoshop 后显示 100%。",
+      "MiniMax H3 Image 新增提示词编码、参考图编码和采样进度。请在「设置 → 本地模型」更新引擎至 2.0.4，已有模型无需重新下载。"
     ],
     "en": [
-      "All local AI tasks now release model memory as soon as they finish. Depth, normal map and Lightsmith analysis no longer keep models loaded for five minutes.",
-      "Removed the release toggle. The panel ignores the old retention preference and keeps your installed models and folder settings."
+      "Local image generation in Create and Modify now shows overall progress, the current stage and completed sampling steps. The bar reaches 100% after Photoshop accepts the result.",
+      "MiniMax H3 Image reports prompt encoding, reference encoding and sampling steps. Update the engine to 2.0.4 in Settings → Local models. Your existing model files are reused."
     ]
   },
-  "signature": "199e706bca367e42a3a8ffa4f918a0538d6467be1819e54827a139391a0074ca6e1735cf8178fa16bb7019ca177fff55499e5cfd1d8101a41ec7f9889e87980f"
+  "signature": "5c3298dbc7abbd7c0aecac8686e9d51d2691a99a3b50b2d1f043f8ed29feb23bca71fc8dd901dc646937bda26bd65f0af84cbf73bbbe50095acc6cb6551cc80c"
 }
