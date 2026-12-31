@@ -1,19 +1,23 @@
 {
   "schema": 1,
   "plugin": "com.jedivisual.photoshop",
-  "version": "2.0.25",
+  "version": "2.0.30",
   "minPS": "23.3.0",
-  "size": 1785644,
-  "sha256": "ce65cf9a7a6869afb6774186cc1e65855050068443434fd97e5d986849f4beda",
+  "size": 1830827,
+  "sha256": "b17b7aa5b6bb667a7ff37503d945799586a562fe6a6dad975903df9514d85ece",
   "notes": {
     "zh": [
-      "「设置 → 本地模型」新增推理引擎更新进度条，显示实际下载量、安装、自检和启用进度。已有模型无需重新下载。",
-      "升级到引擎 2.0.5 时仍需打开一次终端，之后的常规升级可在面板内完成。首次安装、目录迁移和手动修复仍使用终端。"
+      "在设置中登录 Magnific，选择或新建项目和文件夹。图片和蒙版直传 Magnific，输入与结果共用所选位置，共享项目成员可能有权查看。",
+      "Magnific 支持 GPT Image 2.6、FLUX.3.1 Image、Grok Imagine 2、原生蒙版精修、分层 PSD、抠图、深度图、定向打光和经典放大。",
+      "任务记录显示目标项目。智能分层归档未确认时会提示核对。可在设置中将本地 MCP 更新至 2.0.11。",
+      "提示词改写支持长边 2048 像素的预览图。本地 Qwen4 请更新到引擎 2.0.6，已有模型无需重新下载。"
     ],
     "en": [
-      "Settings → Local models now shows engine download bytes and progress through installation, testing and startup. Your model files stay in place.",
-      "Updating to engine 2.0.5 opens Terminal once. Future updates run in the panel. First setup, folder moves and manual repairs still use Terminal."
+      "Sign in to Magnific and choose or create a project or folder. Inputs and results go directly to that destination. Members of shared projects may have access.",
+      "Magnific adds GPT Image 2.6, FLUX.3.1 Image, Grok Imagine 2, masked retouching, layered PSDs, cutouts, depth maps, directional lighting and Classic upscale.",
+      "History shows the target project and flags unconfirmed Auto Layers transfers. Local MCP 2.0.11 is available in Settings.",
+      "Prompt previews support up to 2048 pixels on the long edge. Update the engine to 2.0.6 for local Qwen4. Existing model downloads are retained."
     ]
   },
-  "signature": "e5fdcb2a7064d7817e89de0ad99c4a7efb6d7185fbb5b0794f2f256ecd22e7b7ef9829e17ee28a9c31cf754bead88ce7d420686b4ab4e99cbf101878f9742107"
+  "signature": "6a481500dcb3b73607c04bbbe5d6950b7b1e5e6b1157bc020b7943c73401fe9717f9cdba52950bb6517417aa0ec0b89fee0dc3e1d86dfcb7f4c457206a7a5d0a"
 }
